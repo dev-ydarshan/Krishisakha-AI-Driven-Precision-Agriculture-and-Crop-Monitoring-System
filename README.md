@@ -633,7 +633,7 @@ MIT License - feel free to use this project for educational purposes.
 ## 👨‍💻 Author
 
 **Sushanth KS**  
-GitHub: [@sushanthks18](https://github.com/sushanthks18)
+GitHub: [@dev-ydarshan](https://github.com/dev-ydarshan)
 
 ---
 
