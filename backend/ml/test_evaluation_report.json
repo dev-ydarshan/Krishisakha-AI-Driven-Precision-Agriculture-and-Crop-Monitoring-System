@@ -1,0 +1,340 @@
+{
+  "evaluation_timestamp_iso": "2026-11-23T04:38:27Z",
+  "checkpoint_used": "mobilenet_v2_disease_best.pth",
+  "best_epoch": 22,
+  "test_samples_count": 291,
+  "overall_metrics": {
+    "accuracy": 0.9037800687285223,
+    "macro_precision": 0.9438094098451889,
+    "macro_recall": 0.952351386844307,
+    "macro_f1": 0.9464738238866672
+  },
+  "per_class_metrics": {
+    "Paddy___Bacterial_Blight": {
+      "precision": 0.7142857142857143,
+      "recall": 0.8928571428571429,
+      "f1_score": 0.7936507936507937,
+      "support": 28
+    },
+    "Paddy___Blast": {
+      "precision": 0.7948717948717948,
+      "recall": 0.6595744680851063,
+      "f1_score": 0.7209302325581396,
+      "support": 47
+    },
+    "Paddy___Brown_Spot": {
+      "precision": 0.8421052631578947,
+      "recall": 0.7804878048780488,
+      "f1_score": 0.810126582278481,
+      "support": 41
+    },
+    "Paddy___Healthy": {
+      "precision": 0.8620689655172413,
+      "recall": 1.0,
+      "f1_score": 0.9259259259259259,
+      "support": 25
+    },
+    "Ragi___Blast": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 18
+    },
+    "Ragi___Brown_Spot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 18
+    },
+    "Ragi___Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 18
+    },
+    "Jowar___Anthracnose": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 12
+    },
+    "Jowar___Leaf_Blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 18
+    },
+    "Jowar___Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 18
+    },
+    "Coconut___Bud_Rot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 12
+    },
+    "Coconut___Leaf_Spot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 12
+    },
+    "Coconut___Stem_Bleeding": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 12
+    },
+    "Coconut___Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 12
+    }
+  },
+  "confusion_matrix": [
+    [
+      25,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      31,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      32,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      12
+    ]
+  ],
+  "class_labels": [
+    "Paddy___Bacterial_Blight",
+    "Paddy___Blast",
+    "Paddy___Brown_Spot",
+    "Paddy___Healthy",
+    "Ragi___Blast",
+    "Ragi___Brown_Spot",
+    "Ragi___Healthy",
+    "Jowar___Anthracnose",
+    "Jowar___Leaf_Blight",
+    "Jowar___Healthy",
+    "Coconut___Bud_Rot",
+    "Coconut___Leaf_Spot",
+    "Coconut___Stem_Bleeding",
+    "Coconut___Healthy"
+  ]
+}

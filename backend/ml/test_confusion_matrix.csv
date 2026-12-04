@@ -1,0 +1,15 @@
+True\Pred,Paddy___Bacterial_Blight,Paddy___Blast,Paddy___Brown_Spot,Paddy___Healthy,Ragi___Blast,Ragi___Brown_Spot,Ragi___Healthy,Jowar___Anthracnose,Jowar___Leaf_Blight,Jowar___Healthy,Coconut___Bud_Rot,Coconut___Leaf_Spot,Coconut___Stem_Bleeding,Coconut___Healthy
+Paddy___Bacterial_Blight,25,2,1,0,0,0,0,0,0,0,0,0,0,0
+Paddy___Blast,10,31,5,1,0,0,0,0,0,0,0,0,0,0
+Paddy___Brown_Spot,0,6,32,3,0,0,0,0,0,0,0,0,0,0
+Paddy___Healthy,0,0,0,25,0,0,0,0,0,0,0,0,0,0
+Ragi___Blast,0,0,0,0,18,0,0,0,0,0,0,0,0,0
+Ragi___Brown_Spot,0,0,0,0,0,18,0,0,0,0,0,0,0,0
+Ragi___Healthy,0,0,0,0,0,0,18,0,0,0,0,0,0,0
+Jowar___Anthracnose,0,0,0,0,0,0,0,12,0,0,0,0,0,0
+Jowar___Leaf_Blight,0,0,0,0,0,0,0,0,18,0,0,0,0,0
+Jowar___Healthy,0,0,0,0,0,0,0,0,0,18,0,0,0,0
+Coconut___Bud_Rot,0,0,0,0,0,0,0,0,0,0,12,0,0,0
+Coconut___Leaf_Spot,0,0,0,0,0,0,0,0,0,0,0,12,0,0
+Coconut___Stem_Bleeding,0,0,0,0,0,0,0,0,0,0,0,0,12,0
+Coconut___Healthy,0,0,0,0,0,0,0,0,0,0,0,0,0,12
