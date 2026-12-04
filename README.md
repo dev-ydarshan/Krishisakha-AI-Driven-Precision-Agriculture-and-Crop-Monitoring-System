@@ -632,7 +632,7 @@ MIT License - feel free to use this project for educational purposes.
 
 ## 👨‍💻 Author
 
-**Sushanth KS**  
+**Y DARSHAN**  
 GitHub: [@dev-ydarshan](https://github.com/dev-ydarshan)
 
 ---
@@ -650,8 +650,8 @@ GitHub: [@dev-ydarshan](https://github.com/dev-ydarshan)
 ## 📞 Support
 
 For issues, questions, or feature requests:  
-- Open an issue on [GitHub](https://github.com/sushanthks18/phase3second/issues)
-- Contact: [GitHub Profile](https://github.com/sushanthks18)
+- Open an issue on [GitHub](https://github.com/dev-ydarshan/phase3second/issues)
+- Contact: [GitHub Profile](https://github.com/dev-ydarshan)
 
 ---
 
