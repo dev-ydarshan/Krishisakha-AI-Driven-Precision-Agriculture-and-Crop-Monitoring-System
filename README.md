@@ -1,4 +1,4 @@
-# Krishi Sakha (ಕೃಷಿಸಖ) – Soil's Voice for the Farmer
+# Krishi Sakha – Soil's Voice for the Farmer
 
 A comprehensive agricultural IoT management system integrating ESP32 sensors, machine learning, satellite monitoring, smart irrigation, live mandi prices, agricultural news, and farmer-labour marketplace. Built for real-time, production-ready agricultural decision support.
 
